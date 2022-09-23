@@ -1,1 +1,1 @@
-Ovo je test repozitorij u kojim radimo proof of concept.
+Ovo je test repozitorij u kojem radim proof of concept.
